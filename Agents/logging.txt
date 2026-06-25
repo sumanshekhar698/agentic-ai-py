@@ -1,0 +1,8 @@
+Your Conversation Log:
+You: Hi I am Suman
+AI: Hello, Suman! How can I assist you today?
+
+You: what is my name ?
+AI: You mentioned that your name is Suman. How can I help you today?
+
+End of Conversation
